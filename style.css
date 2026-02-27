@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+}
+
+.hero {
+  padding: 80px 0;
+}
+
+.hero span {
+  color: #FFD400;
+}
+
+button {
+  padding: 12px 25px;
+  background: #FFD400;
+  border: none;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.features {
+  background: #F8FAFC;
+  padding: 80px 0;
+}
+
+.grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  width: 250px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.cta {
+  background: #FFD400;
+  padding: 60px 0;
+}
+
+footer {
+  background: #0F172A;
+  color: white;
+  padding: 20px;
+}
